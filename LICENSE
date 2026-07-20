@@ -1,21 +1,22 @@
-MIT License
+Copyright (c) 2025. Tous droits réservés.
 
-Copyright (c) 2026
+Aucune licence n'est accordée pour ce projet.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Ce code source est la propriété exclusive de son auteur. Il est mis à
+disposition publiquement à des fins de consultation uniquement (ex :
+portfolio, démonstration de compétences). Sauf autorisation écrite
+explicite de l'auteur, il est interdit de :
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+- copier, reproduire ou redistribuer ce code, en totalité ou en partie ;
+- le modifier ou créer des œuvres dérivées ;
+- l'utiliser à des fins commerciales ou personnelles ;
+- le republier sous un autre nom ou dans un autre dépôt.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+L'absence de licence signifie que les droits d'auteur par défaut
+s'appliquent : la simple visibilité publique du code sur GitHub ne
+constitue pas une autorisation d'utilisation. L'auteur reste seul
+détenteur de tous les droits sur ce projet.
+
+Pour toute demande d'autorisation, contactez l'auteur du dépôt.
+eddinerachadi@rachadifils.com
+eddine.rachadifils.com 
